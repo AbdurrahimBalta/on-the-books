@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "On The Books",
+    "slug": "on-the-books-calendar",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "onthebooks",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.overmind.calenderapp",
+      "buildNumber": "3",
+      "infoPlist": {
+        "CFBundleURLTypes": [
+          {
+            "CFBundleURLName": "onthebooks",
+            "CFBundleURLSchemes": ["onthebooks"]       },
+          {
+            "CFBundleURLName": "com.googleusercontent.apps.32601991862-hfaaq919jo3omaj0vf5d7jlgfn1evsjq",
+            "CFBundleURLSchemes": ["com.googleusercontent.apps.32601991862-hfaaq919jo3omaj0vf5d7jlgfn1evsjq"]
+          }
+        ],
+        "NSCalendarsUsageDescription": "This app needs calendar access to create events from your text messages. We only add new events and never read your existing calendar data.",
+        "CFBundleDisplayName": "On The Books"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.overmind.calenderapp",
+      "versionCode": 2
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://onthebooks.app/"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id-here"
+      }
+    }
+  }
+}
